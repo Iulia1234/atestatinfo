@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body{
+background-color:#d9d9d9;
+color: black;
+}
+html {
+  box-sizing: border-box;
+}
+
+*, *:before, *:after {
+  box-sizing: inherit;
+}
+
+.column {
+  float: left;
+  width: 25%;
+  margin-bottom: 16px;
+  padding: 0 8px;
+}
+
+@media screen and (max-width: 650px) {
+  .column {
+    width: 100%;
+    display: block;
+  }
+}
+
+.card {
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+}
+
+.container {
+  padding: 0 16px;
+}
+
+.container::after, .row::after {
+  content: "";
+  clear: both;
+  display: table;
+}
+
+.title {
+  color: grey;
+}
+
+.button {
+  border: none;
+  outline: 0;
+  display: inline-block;
+  padding: 8px;
+  color: white;
+  background-color: #000;
+  text-align: center;
+  cursor: pointer;
+  width: 100%;
+}
+
+.button:hover {
+  background-color: #555;
+}
+</style>
+</head>
+<body>
+
+<h2>"Mica Enciclopedie Rock" Borozan Constantin</h2>
+<br>
+
+<div class="row">
+  <div class="column">
+    <div class="card">
+      <a class="active" href="volumul_I.html"><img src="coperta.jpg" alt="Volumul I" style="width:100%; height:500px"></a>
+      <div class="container">
+        <h2>Volumul I</h2>
+        <p style="text-align:justify"> De la legendele clasice precum AC/DC și Aerosmith, la formațiile alternative precum Arctic Monkeys și Blur, volumul aduce în prim-plan o panoramă vibrantă a istoriei și evoluției muzicii rock.<br><br></p>
+        <p><button class="button"><a class="active" href="Cumpara.html">Cumpara</a></button></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="column">
+    <div class="card">
+      <a class="active" href="volumul_II.html"><img src="coperta2.jpg" alt="Volumul I" style="width:100%; height:500px"></a>
+      <div class="container">
+        <h2>Volumul II</h2>
+        <p style="text-align:justify">De la clasicii Creedence Clearwater Revival și Doors, la formațiile contemporane ca Eagles și Electric Light Orchestra, volumul explorează o varietate de stiluri și abordări în muzica rock.</p>
+        <p><button class="button"><a class="active" href="Cumpara.html">Cumpara</a></button></p>
+      </div>
+    </div>
+  </div>
+  
+  <div class="column">
+    <div class="card">
+      <a class="active" href="volumul_III.html"><img src="coperta3.jpg" alt="Volumul III" style="width:100%; height:500px"></a>
+      <div class="container">
+        <h2>Volumul III</h2>
+        <p style="text-align:justify"> De la legendarii din trupa Foreigner și formațiile iconice precum Guns N' Roses, până la trupele inovatoare ca Imagine Dragons și The Killers, acest volum explorează diversitatea și inovația din spatele muzicii rock.</p>
+		<p><button class="button"><a class="active" href="Cumpara.html">Cumpara</a></button></p>
+      </div>
+    </div>
+  </div>
+  
+  <div class="column">
+    <div class="card">
+      <a class="active" href="volumul_IV.html"><img src="coperta4.jpg" alt="Volumul IV" style="width:100%; height:500px"></a>
+      <div class="container">
+        <h2>Volumul IV</h2>
+        <p style="text-align:justify">De la legendele rock precum Led Zeppelin și Kiss, la trupele contemporane ca Kings of Leon și Linkin Park, acest volum explorează o gamă variată de stiluri și expresii artistice.</p>
+        <p><button class="button"><a class="active" href="Cumpara.html">Cumpara</a></button></p>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="row">
+  <div class="column">
+	<div class="card">
+	  <a class="active" href="volumul_V.html"><img src="coperta5.jpg" alt="Volumul V" style="width:100%; height:500px"></a>
+	  <div class="container">
+		<h2>Volumul V</h2>
+		<p style="text-align:justify"> De la legendarul Metallica și iconicele trupe Nirvana și Pink Floyd, până la formațiile mai recente ca Muse și Queens of the Stone Age, acest volum explorează o varietate de expresii artistice și influențe.</p>
+		<p><button class="button"><a class="active" href="Cumpara.html">Cumpara</a></button></p>
+	  </div>
+    </div>
+  </div>
+  
+  <div class="column">
+	<div class="card">
+	  <a class="active" href="volumul_VI.html"><img src="coperta6.jpg" alt="Volumul VI" style="width:100%; height:500px"></a>
+	  <div class="container">
+		<h2>Volumul VI</h2>
+		<p style="text-align:justify">De la clasicii Rolling Stones și legendarul Roger Waters, la formațiile contemporane ca Radiohead și The Strokes, acest volum explorează diversitatea și inovația din spatele muzicii rock.</p>
+		<p><button class="button"><a class="active" href="Cumpara.html">Cumpara</a></button></p>
+	  </div>
+    </div>
+  </div>
+  
+  <div class="column">
+	<div class="card">
+	  <a class="active" href="volumul_VII.html"><img src="coperta7.jpg" alt="Volumul VII" style="width:100%; height:500px"></a>
+	  <div class="container">
+		<h2>Volumul VII</h2>
+		<p style="text-align:justify"> De la formații clasice precum U2 și Van Halen, la trupe mai contemporane ca The White Stripes și Yeah Yeah Yeahs, acest volum explorează o diversitate de expresii artistice și influențe.<br><br></p>
+		<p><button class="button"><a class="active" href="Cumpara.html">Cumpara</a></button></p>
+	  </div>
+    </div>
+  </div>
+ </div>
+
+
+</body>
+</html>

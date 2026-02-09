@@ -1,0 +1,13 @@
+INTRODUCERE
+Am ales aceasta tema deoarece bunicul meu a scris aceste 7 volume. Imi doresc ca mai tarziu sa ajunga mai departe informatia din aceste carti pentru ca este valoroasa si nu trebuie ignorata. 
+Mica Enciclopedie Rock este o serie de 7 carti care contin informatii referitoare la fiecare trupa si cantaret de muzica rock si nu numai incepand cu litera A si terminandu-se cu litera Z. Pe langa trupe si cantareti, sunt descrise, dar nu in detaliu, fiecare gen muzical derivat din rock. Aceasta serie este una unica in Romania si este dedicata celor pasionati de rock. 
+Asa cum am spus, fiecare carte din serie ofera o incursiune detaliata in lumea rockului. De la pioneri ai genului pana la formatii contemporane, aceste carti ofera informatii esentiale despre istoria, evolutia si contributiile fiecarei trupe in universul muzicii rock. Eu cred ca Mica Enciclopedie Rock reprezinta un ghid pentru orice iubitor al acestui gen muzical.
+
+STRUCTURA LUCRARII
+Lucrarea am gandit-o ca fiind o pagina de cumparare a acestor carti, pentru ca vreau ca toata lumea sa poata sa aiba aceasta carte in biblioteca personala.
+Aceasta lucrare are urmatoarele componente:
+-Pagina principala
+-Pagina „Despre”
+-Pagina „Carti”
+-Pagina „Autor”
+-Pagina „Cumpara„
